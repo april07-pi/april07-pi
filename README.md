@@ -1,51 +1,84 @@
- Nokwazi Nobuhle Xaba
-Software Developer • Student Founder • IT & Computer Science
+Hi, I'm Nokwazi Nobuhle Xaba 👋
 
-South African developer building accessible technology
-for education, opportunity and digital inclusion.
+Full-Stack Developer in Progress | IT & Computer Science Student | Student Founder
 
-CURRENTLY BUILDING
-→ KodeMamas https://play.google.com/store/apps/details?id=com.aistudio.kodemamas.hftxyz
-→clinik buddy 
+🇿🇦 South African technology student passionate about building practical software that solves real-world problems.
 
-TECHNOLOGIES
-Kotlin • Jetpack Compose • Android
-Python • JavaScript • React
-Firebase • Room • REST APIs
-Git • GitHub • AI APIs
+I'm developing my skills in frontend development, backend programming, databases, APIs and mobile application development through coursework and independent projects.
 
-FEATURED PROJECTS
+🚀 Featured Projects
 
-KodeMamas
-Multilingual, offline-first coding education platform...
+1. KodeMamas
 
-YouthConnect
-South African youth opportunity platform...
+An offline-first, multilingual coding education application designed to make programming more accessible.
 
-KodeMamas Website
-Web platform supporting the KodeMamas ecosystem...
+- "View source code" (https://github.com/april07-pi/Kodemamassssss)
+- "Google Play" (https://play.google.com/store/apps/details?id=com.aistudio.kodemamas.hftxyz)
 
-WHAT I'M LEARNING
-...📱 Android
-🌐 Web
-🧠 AI
-🔐 Cybersecurity
-🇿🇦 Digital inclusion
+2. KodeMamas Website
+
+A web project supporting the KodeMamas ecosystem.
+
+"View repository" (https://github.com/april07-pi/Kodemamas-website-)
+
+3. YouthConnect
+
+A youth-focused digital platform project.
+
+"View repository" (https://github.com/april07-pi/Youthconnect)
+
+4. Album API
+
+Python practical project exploring REST API integration and music album data.
+
+"View repository" (https://github.com/april07-pi/Album-API-)
+
+5. Bookstore API
+
+Python practical project exploring API interactions with bookstore data.
+
+"View repository" (https://github.com/april07-pi/Bookstore-api)
+
+6. Flet Greeting App
+
+A two-view application developed as part of my application development learning.
+
+"View repository" (https://github.com/april07-pi/2-view-Greeting-fleet-app)
+
+💻 Technologies
+
+Programming: Python, JavaScript, Kotlin
+Frontend: HTML, CSS, React
+Mobile: Android, Jetpack Compose
+Backend & Data: Firebase, Room, REST APIs
+Tools: Git, GitHub
+
+These represent technologies I have worked with or am currently learning.
+
+📚 Current Learning Focus
+
+- Full-stack software development
+- Database design and integration
+- REST API development
+- Mobile and web applications
+- Software engineering fundamentals
+- Cybersecurity foundations
+
+🎯 Career Goals
+
+I'm actively working towards opportunities in:
+
+- Software development internships
+- Technology learnerships
+- Junior developer positions
+- Full-stack development opportunities
+
+🤝 Connect With Me
+
+- "LinkedIn" (https://www.linkedin.com/in/nokwazi-nobuhle-xaba-645998306/)
+- "Email" (mailto:xabanhlanhleni@gmail.com)
+- "GitHub" (https://github.com/april07-pi)
+
 ---
 
-## 📫 Connect with Me
-- [LinkedIn](https://www.linkedin.com/in/nokwazi-nobuhle-xaba-645998306?utm_source=share&utm_campaign=share_via&utm_content=profile&utm_medium=android%20app)  
-- [Email](mailto:xabanhlanhleni@gmail.com)  
-
----
-
-## ⚡ Fun Fact
-I’m passionate about **making coding accessible** in local languages and for people of all ages, because technology should be for everyone!  
-
----
-
-*“Empowering communities through code, one project at a time.”* 🚀 
-<!---
-april07-pi/april07-pi is a ✨ special ✨ repository because its `README.md` (this file) appears on your GitHub profile.
-You can click the Preview link to take a look at your changes.
---->
+Building, learning and growing — one project at a time. 🚀
